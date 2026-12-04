@@ -69,3 +69,7 @@ App configs are stored in `data/apps.json` (file-based JSON, excluded from git).
 ## Security Notes
 
 nativefier's internal Electron packaging toolchain contains known vulnerabilities in `@babel/traverse` and `form-data`. These are scoped to its own build process and are not reachable from this application's request handlers. See the PR description for full details.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
